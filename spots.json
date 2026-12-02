@@ -3637,7 +3637,8 @@
     "description": "\"預備!蓮之空!105\" #41 取景地\n(食物見圖片)\n\n「蓮ノ空×８番らーめん」第二彈\n桂城泉 角色展示板",
     "googleMap": "https://maps.app.goo.gl/89ZuPP47VPCXturt7",
     "categories": [
-      3
+      3,
+      14
     ],
     "gallery": [
       "images/sehasu_105_41_16.png",
@@ -3650,7 +3651,8 @@
       "images/sehasu_105_41_32.png",
       "images/sehasu_105_41_33.png",
       "images/sehasu_105_41_34.png",
-      "images/sehasu_105_41_35.png"
+      "images/sehasu_105_41_35.png",
+      "images/goods_8ramen2_02.jpg"
     ],
     "thumb": "images/sehasu_105_41_16.png"
   },
@@ -5305,5 +5307,45 @@
       "images/live_akabane_02.jpg"
     ],
     "thumb": "images/live_akabane_01.jpg"
+  },
+  {
+    "id": 1796234166846,
+    "name": "橫濱BUNTAI",
+    "lat": 35.440998,
+    "lng": 139.636479,
+    "address": "神奈川県横浜市中区不老町２丁目７番１",
+    "hours": "-",
+    "holiday": "-",
+    "phone": "-",
+    "cost": "-",
+    "description": "Live會場: 蓮之空 106th OPENING LIVE EVENT ～Bloom the Smile～",
+    "googleMap": "https://maps.app.goo.gl/sSVLfGevM4Xq2NdBA",
+    "categories": [
+      6
+    ],
+    "gallery": [
+      "images/live_yokohamabuntai_01.jpg"
+    ],
+    "thumb": "images/live_yokohamabuntai_01.jpg"
+  },
+  {
+    "id": 1796235462988,
+    "name": "8番拉麵 羽咋店",
+    "lat": 36.888877,
+    "lng": 136.777909,
+    "address": "石川県羽咋市兵庫町巳11",
+    "hours": "11:00～22:00（水曜日は15時まで）",
+    "holiday": "-",
+    "phone": "+81 767-22-2451",
+    "cost": "飲食店",
+    "description": "「蓮ノ空×８番らーめん」第二彈\n大沢瑠璃乃 角色展示板",
+    "googleMap": "https://maps.app.goo.gl/85KqggQWfbzWW1ye8",
+    "categories": [
+      14
+    ],
+    "gallery": [
+      "images/goods_8ramen2_02.jpg"
+    ],
+    "thumb": "images/goods_8ramen2_02.jpg"
   }
 ]
