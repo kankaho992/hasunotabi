@@ -11824,9 +11824,9 @@
   },
   {
     "id": 1796383041386,
-    "name": "Youtube頻道「せーので！はすのそら！」",
-    "startDate": "2027-12-04",
-    "endDate": "2027-12-04",
+    "name": "Youtube頻道「せーので！はすのそら！特別編！」Aqours×蓮ノ空スペシャルコラボ！",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
     "time": "20:00",
     "location": "",
     "description": "",
@@ -11855,5 +11855,22 @@
       "images/hasu_note_comic_11_01.jpg"
     ],
     "thumb": "images/hasu_note_comic_11_01.jpg"
+  },
+  {
+    "id": 1796403693340,
+    "name": "Youtube頻道會員限定動畫 #99「来栖りん×進藤あまね　江ノ島デート未公開」",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "time": "20:30",
+    "location": "",
+    "description": "🪷YouTubeメンバーシップ情報🪷\n\nメンバーシップ限定動画#99 を公開しました🌟\n\n【メンバーシップ限定動画】#99\n来栖りん×進藤あまね　江ノ島デート未公開\n\n⏬視聴はこちら\nhttps://youtu.be/DW4XkqIkUYI\n\n⏬メンバーシップのご登録はこちら\nhttps://youtube.com/channel/UCxUgvwrVfqVpyak4cuKcevQ/join\n\nぜひご覧ください👀\n※ゴールドコースに登録されている方のみ視聴可能となっております。",
+    "googleMap": "",
+    "categories": [
+      1
+    ],
+    "gallery": [
+      "images/sehasu_memship_99_01.jpg"
+    ],
+    "thumb": "images/sehasu_memship_99_01.jpg"
   }
 ]
